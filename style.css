@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+
+body{
+    background-color: #57C785;
+}
+
+.container{
+    margin: 8rem auto;
+    padding: 0.5rem;
+    height: 10rem;
+    width: 15rem;
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;
+    gap: 1rem;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px purple;
+}
+
+.timer{
+
+font-size: 35px;
+}
+
+.button{
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+
+}
+button{
+    padding: 0.5rem;
+    border-radius: 10px;
+}
